@@ -35,4 +35,17 @@ Status: Planejado
 
 ## Aprendizado contínuo
 
+Learning Roadmap
+
+* [x]	Introduction to Cloud Computing
+* [ ]	Azure Fundamentals (AZ-900)
+* [ ]	Azure Portal and Resource Management
+* [ ]	Identity and Access Management
+* [ ]	Azure Storage
+* [ ]	Virtual Machines and Networking
+* [ ]	Azure Automation
+* [ ]	Cloud Administration (AZ-104)
+
+Goal: Develop practical skills in Azure Cloud Administration and Automation.
+
 Este portfólio será atualizado conforme o avanço dos estudos e a execução dos laboratórios práticos.
