@@ -25,3 +25,6 @@ Status
 Projeto concluído – atividade prática de aprendizado em Microsoft Azure.
 
 Desenvolvido como parte do meu portfólio de estudos em Cloud Computing.
+
+Acesso ao projeto
+Site publicado no azure: https://stsitesstatic2027.z13.web.core.windows.net/
