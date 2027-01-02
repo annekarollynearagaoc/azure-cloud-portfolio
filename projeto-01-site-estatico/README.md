@@ -28,3 +28,11 @@ Desenvolvido como parte do meu portfólio de estudos em Cloud Computing.
 
 Acesso ao projeto
 Site publicado no azure: https://stsitesstatic2027.z13.web.core.windows.net/
+
+Arquitetura do projeto
+O projeto utiliza o Azure Storage Account com o recurso Static Website habilitado.
+Fluxo de funcionamento:
+O usuário acessa o endereço público do site.
+O Azure Storage recebe a solicitação.
+O serviço entrega o arquivo index.html armazenado no contêiner $web.
+O navegador exibe a página HTML.
